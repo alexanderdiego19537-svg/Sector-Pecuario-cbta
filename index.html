@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sector Pecuario — CBTa No. 134</title>
+  <meta name="description" content="Conoce el Sector Pecuario del CBTa No. 134: cría y manejo de cerdos y borregos, instalaciones modernas y formación práctica para los estudiantes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════ LOADER ════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <svg class="loader-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="30" r="28" stroke="#5a8a4a" stroke-width="2" stroke-dasharray="175" stroke-dashoffset="175">
+          <animate attributeName="stroke-dashoffset" from="175" to="0" dur="1.2s" fill="freeze" />
+        </circle>
+        <path d="M20 34 C20 28 24 24 30 24 C36 24 40 28 40 34" stroke="#5a8a4a" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="25" cy="30" r="2" fill="#5a8a4a"/>
+        <circle cx="35" cy="30" r="2" fill="#5a8a4a"/>
+      </svg>
+      <span class="loader-text">Sector Pecuario</span>
+    </div>
+  </div>
+
+  <!-- ════════════ NAVBAR ════════════ -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-brand">
+        <span class="brand-mark">🌿</span>
+        <span class="brand-text">Sector <strong>Pecuario</strong></span>
+      </a>
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Menú principal">
+        <a href="#inicio" class="nav-link" data-section="inicio">Inicio</a>
+        <a href="#quienes-somos" class="nav-link" data-section="quienes-somos">¿Quiénes somos?</a>
+        <a href="#animales" class="nav-link" data-section="animales">Nuestros Animales</a>
+        <a href="#galeria" class="nav-link" data-section="galeria">Galería</a>
+        <a href="#actividades" class="nav-link" data-section="actividades">Actividades</a>
+        <a href="#contacto" class="nav-link" data-section="contacto">Contacto</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════ HERO ════════════ -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg">
+        <img src="images/instalaciones-exterior.jpeg" alt="Instalaciones del Sector Pecuario" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content" data-reveal>
+        <div class="hero-live-badge">
+          <span class="live-dot"></span>
+          <span>Monitoreo Activo Tetlanohcan: 18°C • Estado Óptimo</span>
+        </div>
+        <span class="hero-eyebrow">CBTa No. 134 — Tlaxcala</span>
+        <h1 class="hero-title">Sector<br /><em>Pecuario</em></h1>
+        <p class="hero-sub">Formación práctica en producción animal: cría, manejo y cuidado de cerdos y borregos bajo supervisión docente.</p>
+        <div class="hero-cta-group">
+          <a href="#quienes-somos" class="btn btn-primary">Conoce más</a>
+          <a href="#galeria" class="btn btn-ghost">Ver galería</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Desliza</span>
+        <div class="scroll-arrow"></div>
+      </div>
+      <div class="hero-stats" data-reveal>
+        <div class="stat-item">
+          <span class="stat-number" data-count="2">0</span>
+          <span class="stat-label">Especies</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="134">0</span>
+          <span class="stat-label">CBTa</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="100">0</span>
+          <span class="stat-label">% Práctico</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ QUIÉNES SOMOS ════════════ -->
+    <section id="quienes-somos" class="section section-about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Nuestra área</span>
+          <h2>¿Quiénes son?</h2>
+          <p class="section-intro">El Sector Pecuario es una de las áreas productivas del Centro de Bachillerato Tecnológico agropecuario No. 134. Aquí los estudiantes aprenden de manera directa el manejo responsable de animales de granja.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card" data-reveal>
+            <div class="about-icon">🐖</div>
+            <h3>Porcinos</h3>
+            <p>Manejo de cerdos de raza combinada <strong>Pietrain × Landrace</strong>, reconocida por su alto rendimiento en carne. Los estudiantes participan en todas las etapas del proceso productivo.</p>
+          </div>
+          <div class="about-card" data-reveal>
+            <div class="about-icon">🐑</div>
+            <h3>Ovinos</h3>
+            <p>Cuidado y alimentación de borregos en instalaciones habilitadas dentro del plantel. Los animales reciben atención diaria por parte del alumnado bajo supervisión.</p>
+          </div>
+          <div class="about-card" data-reveal>
+            <div class="about-icon">🩺</div>
+            <h3>Atención médica</h3>
+            <p>Cuando algún animal presenta una herida o enfermedad, los estudiantes de <strong>SSP</strong> (Servicios de Salud al Plantel) son los responsables de diagnosticar y curar.</p>
+          </div>
+          <div class="about-card" data-reveal>
+            <div class="about-icon">📚</div>
+            <h3>Aprendizaje vivencial</h3>
+            <p>Cada actividad en el sector —desde la limpieza hasta la alimentación— está integrada al plan de estudios, convirtiendo el trabajo diario en experiencia profesional real.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ ANIMALES ════════════ -->
+    <section id="animales" class="section section-animals">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Biodiversidad</span>
+          <h2>Nuestros Animales</h2>
+        </div>
+        <div class="animals-tabs" role="tablist" aria-label="Selecciona especie">
+          <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-cerdos" id="btn-cerdos" data-tab="cerdos">🐖 Cerdos</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-borregos" id="btn-borregos" data-tab="borregos">🐑 Borregos</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-cerdos" role="tabpanel" aria-labelledby="btn-cerdos">
+          <div class="animal-detail">
+            <div class="animal-images" data-reveal>
+              <img src="images/cerdos-lechones.jpeg" alt="Lechones Pietrain-Landrace en el área de maternidad" class="img-main" loading="lazy"/>
+              <img src="images/cerdo-adulto.jpeg" alt="Cerdo adulto de raza combinada Pietrain-Landrace" class="img-secondary" loading="lazy"/>
+            </div>
+            <div class="animal-info" data-reveal>
+              <div class="animal-badge">Pietrain × Landrace</div>
+              <h3>Porcinos — Raza Combinada</h3>
+              <p>El plantel trabaja con la cruzada <strong>Pietrain × Landrace</strong>, una combinación que combina la musculatura excepcional del Pietrain con la prolificidad y docilidad del Landrace. El profesor encargado del sector confirmó esta información directamente.</p>
+              <ul class="animal-facts">
+                <li><span class="fact-icon">⚡</span><span>Alta eficiencia de conversión alimenticia</span></li>
+                <li><span class="fact-icon">💪</span><span>Excelente desarrollo muscular (jamón y lomo)</span></li>
+                <li><span class="fact-icon">🍼</span><span>Gran capacidad reproductiva</span></li>
+                <li><span class="fact-icon">🧹</span><span>Limpieza diaria de corrales a cargo de alumnos</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-borregos" role="tabpanel" aria-labelledby="btn-borregos" hidden>
+          <div class="animal-detail">
+            <div class="animal-images" data-reveal>
+              <img src="images/borregos.jpeg" alt="Rebaño de borregos en las instalaciones del sector" class="img-main img-main--tall" loading="lazy"/>
+            </div>
+            <div class="animal-info" data-reveal>
+              <div class="animal-badge">Sector Ovino</div>
+              <h3>Borregos del Plantel</h3>
+              <p>El sector cuenta con un rebaño de ovinos que convive en las mismas instalaciones que los porcinos. Los alumnos aprenden sobre etología, manejo sanitario y nutrición de pequeños rumiantes.</p>
+              <ul class="animal-facts">
+                <li><span class="fact-icon">🌾</span><span>Alimentación con forraje y concentrado</span></li>
+                <li><span class="fact-icon">🛖</span><span>Refugio techado dentro del plantel</span></li>
+                <li><span class="fact-icon">🩺</span><span>Atención médica por alumnos de SSP</span></li>
+                <li><span class="fact-icon">📋</span><span>Registro de peso y sanidad periódico</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ SIMULADOR (WOW FACTOR) ════════════ -->
+    <section id="simulador" class="section section-simulator">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Herramienta Didáctica</span>
+          <h2>Simulador de Raciones</h2>
+          <p class="section-intro">Una calculadora interactiva diseñada para que los estudiantes estimen el consumo diario de alimento y agua según el peso del animal.</p>
+        </div>
+        
+        <div class="simulator-card" data-reveal>
+          <div class="simulator-controls">
+            <div class="control-group">
+              <label class="control-label">1. Selecciona la Especie</label>
+              <div class="specie-toggle">
+                <button class="specie-btn active" id="sim-cerdo" data-specie="cerdo">🐖 Porcinos</button>
+                <button class="specie-btn" id="sim-borrego" data-specie="borrego">🐑 Ovinos</button>
+              </div>
+            </div>
+            
+            <div class="control-group">
+              <label class="control-label">2. Ajusta el Peso Estimado</label>
+              <div class="range-container">
+                <span class="range-min" id="weight-min">10 kg</span>
+                <input type="range" id="weight-slider" min="10" max="150" value="45" class="custom-slider">
+                <span class="range-max" id="weight-max">150 kg</span>
+              </div>
+              <div class="weight-display">
+                <span class="weight-value" id="weight-val">45</span> <span class="weight-unit">kg</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="simulator-results">
+            <div class="result-box">
+              <span class="result-icon">🌾</span>
+              <div class="result-info">
+                <h4>Ración de Alimento</h4>
+                <p class="result-value" id="res-food">1.8 kg / día</p>
+                <span class="result-desc" id="res-food-type">Crecimiento (Alimento concentrado)</span>
+              </div>
+            </div>
+            
+            <div class="result-box">
+              <span class="result-icon">💧</span>
+              <div class="result-info">
+                <h4>Consumo de Agua</h4>
+                <p class="result-value" id="res-water">4.5 L / día</p>
+                <span class="result-desc" id="res-water-desc">Agua limpia a libre acceso</span>
+              </div>
+            </div>
+
+            <div class="result-box">
+              <span class="result-icon">💡</span>
+              <div class="result-info">
+                <h4>Frecuencia y Limpieza</h4>
+                <p class="result-value" id="res-freq">2 veces / día</p>
+                <span class="result-desc" id="res-freq-desc">Limpieza del comedero antes de servir</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ GALERÍA ════════════ -->
+    <section id="galeria" class="section section-gallery">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Imágenes reales</span>
+          <h2>Galería</h2>
+          <p class="section-intro">Fotografías tomadas dentro de las instalaciones del Sector Pecuario del CBTa No. 149.</p>
+        </div>
+        <div class="gallery-grid" data-reveal>
+          <div class="gallery-item gallery-item--wide" data-lightbox>
+            <img src="images/instalaciones-exterior.jpeg" alt="Vista exterior de las instalaciones del Sector Pecuario" loading="lazy"/>
+            <div class="gallery-caption">Instalaciones — Vista exterior</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+          <div class="gallery-item" data-lightbox>
+            <img src="images/corrales-cerdas.jpeg" alt="Cerdas en corrales de gestación con estructura metálica verde" loading="lazy"/>
+            <div class="gallery-caption">Corrales de gestación</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+          <div class="gallery-item" data-lightbox>
+            <img src="images/corrales-interior.jpeg" alt="Interior de los corrales con cerdos en proceso de crecimiento" loading="lazy"/>
+            <div class="gallery-caption">Interior de corrales</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+          <div class="gallery-item" data-lightbox>
+            <img src="images/cerdos-lechones.jpeg" alt="Lechones en área de maternidad del sector" loading="lazy"/>
+            <div class="gallery-caption">Área de maternidad — lechones</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+          <div class="gallery-item" data-lightbox>
+            <img src="images/cerdo-adulto.jpeg" alt="Cerdo adulto de raza Pietrain-Landrace en corral" loading="lazy"/>
+            <div class="gallery-caption">Cerdo adulto Pietrain-Landrace</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+          <div class="gallery-item" data-lightbox>
+            <img src="images/borregos.jpeg" alt="Rebaño de borregos en las instalaciones del sector" loading="lazy"/>
+            <div class="gallery-caption">Rebaño de borregos</div>
+            <span class="gallery-zoom" aria-hidden="true">🔍</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ LIGHTBOX ════════════ -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+      <button class="lb-close" id="lb-close" aria-label="Cerrar">✕</button>
+      <button class="lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+      <button class="lb-next" id="lb-next" aria-label="Siguiente">›</button>
+      <div class="lb-wrapper">
+        <img id="lb-img" src="" alt="" />
+        <p id="lb-caption"></p>
+      </div>
+    </div>
+
+    <!-- ════════════ ACTIVIDADES ════════════ -->
+    <section id="actividades" class="section section-activities">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Día a día</span>
+          <h2>Actividades del Sector</h2>
+          <p class="section-intro">Las tareas cotidianas que desarrollan los estudiantes dentro del Sector Pecuario.</p>
+        </div>
+        <div class="timeline" data-reveal>
+          <div class="timeline-item">
+            <div class="timeline-dot">1</div>
+            <div class="timeline-content">
+              <h4>Resguardo de animales</h4>
+              <p>Todos los animales —puercos y borregos— son guardados y verificados al inicio y al cierre de cada jornada.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">2</div>
+            <div class="timeline-content">
+              <h4>Alimentación</h4>
+              <p>Se suministra la ración diaria de alimento según especie, edad y etapa productiva de cada animal.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">3</div>
+            <div class="timeline-content">
+              <h4>Limpieza de instalaciones</h4>
+              <p>Los corrales y áreas comunes se limpian regularmente para garantizar la higiene y bienestar de los animales.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">4</div>
+            <div class="timeline-content">
+              <h4>Atención y cuidado</h4>
+              <p>El equipo de alumnos supervisa constantemente el estado de salud de los animales y reporta cualquier anomalía.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">5</div>
+            <div class="timeline-content">
+              <h4>Curación de heridas (SSP)</h4>
+              <p>Cuando un animal presenta una herida o lesión, los estudiantes del servicio SSP son los encargados de realizar la curación bajo supervisión del docente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════ CONTACTO ════════════ -->
+    <section id="contacto" class="section section-contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Ubicación y contacto</span>
+          <h2>Encuéntranos</h2>
+        </div>
+        <div class="contact-grid" data-reveal>
+          <div class="contact-info">
+            <div class="contact-card">
+              <span class="contact-icon">🏫</span>
+              <div>
+                <h4>Institución</h4>
+                <p>Centro de Bachillerato Tecnológico agropecuario No. 134</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">📍</span>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Tlaxcala, México<br/>Sector Pecuario — área de producción animal</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">🌐</span>
+              <div>
+                <h4>Área</h4>
+                <p>Sector Pecuario<br/>Producción porcina y ovina</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon">📖</span>
+              <div>
+                <h4>Módulo</h4>
+                <p>Formación práctica en manejo de ganado y producción agropecuaria</p>
+              </div>
+            </div>
+          </div>
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.2162986423455!2d-98.14257852385968!3d19.26077478223023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfdd8ebaaaaaab%3A0x27dafbca82bfb2a0!2sCentro+De+Bachillerato+Tecnol%C3%B3gico+Agropecuario+N%C3%BAm.+134!5e0!3m2!1ses-419!2smx!4v1718579979313!5m2!1ses-419!2smx"
+              width="100%" height="320" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación CBTa No. 134 Tlaxcala">
+            </iframe>
+            <p class="map-note">📌 CBTa No. 134 — Tlaxcala</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">🌿</span>
+        <span>Sector <strong>Pecuario</strong></span>
+      </div>
+      <p class="footer-copy">© 2026 · CBTa No. 134 · Tlaxcala, México · Todos los derechos reservados</p>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#animales">Animales</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-top" aria-label="Volver arriba" title="Volver arriba">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
